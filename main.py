@@ -7,7 +7,7 @@ TEXT = "You told me to sleep on it; I have been holding your decision since Tues
 
 
 def output_dir() -> str:
-    return os.environ.get("MAKEFUN_OUTPUT_DIR") or "/output"
+    return os.environ.get("MAKEFUN_OUTPUT_DIR") or os.environ.get("OUTPUT_DIR") or "/output"
 
 
 def main() -> None:
